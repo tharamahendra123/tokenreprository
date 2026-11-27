@@ -15,7 +15,8 @@ public class LoginTestDetails extends LoginEnvDetails{
 		lp.login();
 		Thread.sleep(2000);
 		LogoutPageDetailss lg=new LogoutPageDetailss(driver);
-		lg.logout();
+		lg.logout();{
+		System.out.println("thara");
 	}
-
+	}
 }
